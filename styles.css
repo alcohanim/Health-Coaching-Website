@@ -4,3 +4,4 @@
 .visual img.photo-amy{aspect-ratio:4/5;height:auto;object-position:50% 25%}@media(max-width:900px){.visual img.photo-amy{max-height:640px}}
 @media(max-width:620px){.brand{font-size:22px;white-space:nowrap}.menu{white-space:nowrap}}
 @media(max-width:400px){.brand{font-size:19px}.nav{gap:14px}}
+.brand{display:flex;align-items:center;gap:12px;white-space:nowrap}.brand-mark{height:56px;width:auto;flex:none}@media(max-width:900px){.brand{font-size:22px}.brand-mark{height:46px}}@media(max-width:620px){.brand{gap:8px}.brand-mark{height:40px}}@media(max-width:400px){.brand{font-size:17px}.brand-mark{height:32px}}@media(max-width:350px){.brand{font-size:15px;gap:6px}.brand-mark{height:26px}.menu{font-size:13px}}
