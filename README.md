@@ -1,6 +1,6 @@
-# Everyday Strength
+# Everyday Strength Within
 
-Website for Everyday Strength, nutrition and health coaching for women 40+.
+Website for Everyday Strength Within, nutrition and health coaching for women 40+.
 
 It is a static site with no build step, so Vercel serves the files as they are.
 
